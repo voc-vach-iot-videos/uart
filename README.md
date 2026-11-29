@@ -2,7 +2,7 @@
 
 Code và sơ đồ của video **Giao tiếp UART là gì? Hiểu từ mức bit với Arduino và ESP32** trên kênh Vọc Vạch IoT.
 
-▶ Xem video: [link YouTube]
+▶ Xem video: https://youtu.be/1lBXVnS3CDo
 
 ![Thumbnail](images/thumbnail.png)
 
